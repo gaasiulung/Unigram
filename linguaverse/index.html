@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>语界 LinguaVerse · 多语种沉浸式学习平台</title>
+<meta name="description" content="语界 LinguaVerse —— 英语、日语、韩语分级课程，互动式学习模块与沉浸式语言学习体验">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=Spline+Sans+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='4' y='4' width='56' height='56' rx='12' fill='%23211D16'/%3E%3Ctext x='32' y='44' font-size='34' font-family='serif' fill='%23F7F2E7' text-anchor='middle'%3E语%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- 纸张噪点颗粒层 -->
+<div class="grain" aria-hidden="true"></div>
+
+<div id="app">
+  <div id="nav-root"></div>
+  <main id="view-root" class="view-root"></main>
+</div>
+
+<div id="toast-root" class="toast-root" aria-live="polite"></div>
+<div id="modal-root"></div>
+
+<!-- 经典脚本按序加载（同时兼容 file:// 与 http://） -->
+<script src="js/data-en.js"></script>
+<script src="js/data-ja.js"></script>
+<script src="js/data-ko.js"></script>
+<script src="js/store.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/views-auth.js"></script>
+<script src="js/views-home.js"></script>
+<script src="js/views-courses.js"></script>
+<script src="js/views-practice.js"></script>
+<script src="js/views-dashboard.js"></script>
+<script src="js/views-community.js"></script>
+<script src="js/views-achievements.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
